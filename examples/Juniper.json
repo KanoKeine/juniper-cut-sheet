@@ -1,0 +1,44 @@
+{
+  "format": "juniper-cut-sheet/1",
+  "title": "Juniper · The 21:06 service",
+  "fps": "24",
+  "origin": 1,
+  "frames": 528,
+  "cuts": [
+    {
+      "at": 0,
+      "name": "Tunnel approach",
+      "note": "29 mm · Watch the headlights clear the clock."
+    },
+    {
+      "at": 66,
+      "name": "Platform stop",
+      "note": "31 mm · The carriage stops before the doors release."
+    },
+    {
+      "at": 176,
+      "name": "Doors open",
+      "note": "26 mm · Match the two sliding leaves."
+    },
+    {
+      "at": 238,
+      "name": "Down the aisle",
+      "note": "18 mm · Keep the open door in the previous shot."
+    },
+    {
+      "at": 299,
+      "name": "Inside looking out",
+      "note": "22 mm · Watch the gap between the doors narrow."
+    },
+    {
+      "at": 359,
+      "name": "Departure",
+      "note": "30 mm · The doors are fully closed before departure."
+    },
+    {
+      "at": 436,
+      "name": "Last carriage",
+      "note": "26 mm · Hold on the red tail lamps."
+    }
+  ]
+}
